@@ -5,11 +5,15 @@ SPDX-License-Identifier: Apache-2.0
 
 # certorder
 
-[![Build Status](https://github.com/xmidt-org/certorder/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/certorder/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/certorder/graph/badge.svg)](https://codecov.io/gh/xmidt-org/certorder)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/certorder/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/certorder.svg)](https://github.com/xmidt-org/certorder/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/certorder)](https://pkg.go.dev/github.com/xmidt-org/certorder)
+[![Build Status](https://github.com/rdkcentral/certorder/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/certorder/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/certorder/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/certorder.svg)](https://github.com/rdkcentral/certorder/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/certorder)](https://pkg.go.dev/github.com/rdkcentral/certorder)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/certorder](https://github.com/xmidt-org/certorder).
+> The Go module path is now `github.com/rdkcentral/certorder`. To migrate, change
+> imports of `github.com/xmidt-org/certorder` to `github.com/rdkcentral/certorder`.
 
 ## Summary
 

@@ -1,4 +1,4 @@
-module github.com/xmidt-org/certorder
+module github.com/rdkcentral/certorder
 
 go 1.24.2
 
