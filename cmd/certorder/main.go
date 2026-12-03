@@ -8,7 +8,7 @@ import (
 	"os"
 
 	"github.com/alecthomas/kong"
-	"github.com/xmidt-org/certorder"
+	"github.com/rdkcentral/certorder"
 )
 
 type Config struct {
